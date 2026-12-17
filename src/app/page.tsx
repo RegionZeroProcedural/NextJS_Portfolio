@@ -166,10 +166,10 @@ export default function Home() {
                 <p className="experience-subtitle">Frontend development training & project-based experience</p>
                 <p>Completed frontend development training with practical React work, API integration, responsive interfaces, and Git-based development workflows. NFT marketplace development is described as project-based training experience.</p>
               </article>
-              <article data-aos="zoom-in" className="experience-item upcoming-item">
+              <article data-aos="zoom-in" className="experience-item experience-item">
                 <span className="timeline-dot" />
-                <div className="experience-heading"><h3>Skinstric AI</h3><span>Preparing to begin</span></div>
-                <p>Preparing to begin an internship through Frontend Simplified. This opportunity has not yet started.</p>
+                <div className="experience-heading"><h3>Skinstric AI</h3><span>Completed!</span></div>
+                <p>Completed the full Skinstric AI internship, involving parsing data weights from their custom AI model.</p>
               </article>
             </div>
 
