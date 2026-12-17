@@ -168,7 +168,7 @@ export default function Home() {
               </article>
               <article data-aos="zoom-in" className="experience-item experience-item">
                 <span className="timeline-dot" />
-                <div className="experience-heading"><h3>Skinstric AI</h3><span>Completed!</span></div>
+                <div className="experience-heading"><h3>Skinstric AI</h3><span>AI Frontend Engineer Internship</span></div>
                 <p>Completed the full Skinstric AI internship, involving parsing data weights from their custom AI model. These probability weights were represnted with custom UI, and the entire project runs on a custom lightweight animation controller about 1/7 the size of g-zipped GSAP. This also involved camera access, solving state management issues and manual debgging</p>
               </article>
             </div>
